@@ -1,0 +1,314 @@
+CLINICAL FAQ MASTER LIST - SURGIAI WOUND CARE
+================================================
+
+This document contains the complete list of clinical questions and validated medical guidelines used in the SurgiAI Knowledge Base.
+
+CATEGORY: BASIC CARE
+====================
+
+Q: How do I clean my wound?
+GUIDELINE:
+🧼 Wound Cleaning Instructions:
+✅ Basic Cleaning Steps:
+1. Wash your hands thoroughly first
+2. Remove old dressing gently
+3. Clean wound with recommended solution
+4. Pat dry with clean gauze
+5. Apply prescribed ointment if any
+6. Cover with fresh dressing
+
+Cleaning Solutions:
+• 💧 Normal saline (preferred)
+• 💧 Clean running water
+• 💧 Mild soap and water (around wound)
+
+❌ Avoid Using:
+• Hydrogen peroxide (damages new tissue)
+• Alcohol (too harsh, delays healing)
+• Iodine (unless prescribed)
+• Cotton balls (leave fibers)
+
+Q: How often should I change my dressing?
+GUIDELINE:
+🩹 Dressing Change Guidelines:
+⏰ How Often:
+• Days 1-3: Change if wet, soiled, or as directed
+• Days 4-7: Daily changes typically
+• Week 2+: Every 1-2 days
+• Heavily draining: May need 2-3x daily
+
+📋 Steps for Changing:
+1. Gather all supplies first
+2. Wash hands with soap & water
+3. Remove old dressing gently
+4. Clean wound as instructed
+5. Apply any prescribed ointments
+6. Place new dressing
+7. Secure with tape (not too tight)
+8. Dispose of old dressing properly
+
+Q: What supplies do I need?
+GUIDELINE:
+🛒 Wound Care Supplies List:
+🩹 Essential Supplies:
+Dressings:
+• Sterile gauze pads, Non-stick pads, Adhesive bandages, Rolled gauze, Transparent film (Tegaderm)
+Tape:
+• Paper tape (gentle), Cloth tape, Waterproof tape
+Cleaning:
+• Sterile saline solution, Clean washcloths, Cotton-tipped applicators
+Additional:
+• Disposable gloves, Plastic wrap, Antibiotic ointment, Scissors, Mirror, Good lighting
+
+Q: Can I shower with my wound? / When can I take a bath? / When can I swim?
+GUIDELINE:
+🛁 Bathing & Showering Guidelines:
+✅ Showering (Usually OK after 24-48 hours):
+• Quick showers are safe after 24-48 hours
+• Let water run over wound briefly
+• Don't direct water stream at wound
+• Pat dry gently; Apply fresh dressing immediately
+❌ Avoid:
+• Submerging in bath, pool, or hot tub for 2-4 weeks
+• Long hot showers (steam loosens dressings)
+• Scrubbing or rubbing the wound area
+
+Q: Showering With Stitches
+GUIDELINE:
+🚿 Showering With Stitches:
+⏰ Timeline:
+• First 24-48 hours: Keep completely dry
+• Days 3-7: Brief showers usually OK
+• After suture removal: Normal washing
+✅ How to Shower Safely:
+• Keep showers brief (5-10 minutes)
+• Lukewarm water
+• Pat dry gently (don't rub)
+• Apply fresh dressing immediately
+
+CATEGORY: SYMPTOMS & SIGNS
+==========================
+
+Q: Is my wound healing normally?
+GUIDELINE:
+✅ Normal Wound Healing Signs:
+• Days 1-3: Redness (1-2cm), mild swelling, slight warmth, clear/pink drainage.
+• Days 4-7: Redness fades, swelling decreases, pink granulation tissue forming.
+• Days 7-14: Edges sealed, new skin forming, itching (sign of healing!).
+• Weeks 3-6: Scar forming, color fades from red to pink to white.
+
+Q: Is this redness normal?
+GUIDELINE:
+🔴 Understanding Wound Redness:
+✅ Normal Redness:
+• Limited to 1-2 cm around wound edges
+• Decreases over first week
+• No spreading or streaking; Not hot to touch
+⚠️ Concerning Redness:
+• Spreading beyond 2cm; Red streaks moving away
+• Increasing instead of decreasing; Hot to touch
+• Accompanied by fever or pus
+
+Q: Why is my wound itching?
+GUIDELINE:
+🪲 Itching often means healing!
+Why it happens: New nerve endings regenerating, new skin cells forming, histamine release.
+⏰ Peaks around weeks 2-3.
+😌 Management: Cold pack near wound, approved moisturizer (after closure), antihistamine (if OK'd), pat gently instead of scratching.
+
+Q: Is bleeding normal?
+GUIDELINE:
+🩸 Bleeding & Drainage:
+Normal: Light oozing for first 24-48 hours. Stops with gentle pressure.
+🩹 Control: Apply firm, direct pressure for 10-15 minutes without peeking.
+⚠️ Seek Care If: Soaks through bandages, won't stop after 15 min, spurting blood, large clots.
+
+Q: Why is there discharge?
+GUIDELINE:
+💧 Wound Drainage Types:
+✅ Normal: Serous (clear/watery), Sanguineous (bloody - 48hrs), Serosanguineous (pink).
+⚠️ Concern: Purulent (thick, cloudy, yellow/green/brown, foul odor) = Infection sign.
+
+Q: Is swelling normal?
+GUIDELINE:
+🔵 Swelling Guidelines:
+Normal: Expected days 1-3, should decrease days 4-7.
+✅ Reduce: Ice/Cold therapy (48-72h), Elevation (above heart level), Gentle movement.
+⚠️ Concern: Increases after day 3, severe skin tightness, numbness/tingling.
+
+Q: Why is it numb around the wound?
+GUIDELINE:
+🖐️ Numbness & Tingling:
+✅ Normal: Area close to incision; caused by cut nerves; can last weeks to months.
+⚠️ Concern: Spreading numbness, entire limb affected, weakness, color change.
+
+Q: Is this bruising normal?
+GUIDELINE:
+💜 Bruising:
+✅ Normal: Common around site; appears days 1-3; travels down due to gravity.
+Timeline: Purple/Blue -> Green -> Yellow/Brown -> Fading.
+⚠️ Concern: Rapidly expanding, hard swelling (hematoma), severe pain.
+
+CATEGORY: INFECTION CONCERNS
+============================
+
+Q: Signs of infection? / Does my wound look infected? / When should I worry?
+GUIDELINE:
+🚨 Warning Signs of Wound Infection:
+🔴 Redness: Spreading >2cm, red streaks, increasing heat.
+🟡 Discharge: Yellow/green/brown pus, foul odor, increasing amount.
+🌡️ Fever: Above 100.4°F (38°C), chills, sweating.
+😣 Pain: Worsening after day 3, throbbing, not relieved by meds.
+
+Q: Do I need antibiotics?
+GUIDELINE:
+💊 Antibiotic Guidance:
+Only a healthcare provider can prescribe.
+If prescribed: Complete the FULL course even if feeling better.
+Report side effects like severe nausea or rash.
+
+Q: There's a bad smell / Wound Odor
+GUIDELINE:
+👃 Wound Odor Guide:
+Normal: Metallic or none.
+⚠️ Concern: Foul, strong, or fruity odor indicates infection or dead tissue. Clean thoroughly and contact doctor if it persists.
+
+Q: I have a fever
+GUIDELINE:
+🌡️ Fever & Temperature:
+✅ Up to 100.4°F: Low-grade, may be normal 24-48h post-surgery.
+⚠️ 100.4-102°F: Contact your doctor.
+🚨 Above 102°F: Seek immediate care.
+Causes: Body's response (days 1-2) vs Infection/Pneumonia (days 3+).
+
+CATEGORY: STITCHES & SUTURES
+============================
+
+Q: When will my stitches be removed?
+GUIDELINE:
+🧵 Suture Removal Timeline:
+• Face: 5-7 days
+• Scalp/Arms/Hands: 7-10 days
+• Abdomen/Legs/Feet/Back: 10-14 days
+• Joints: 14+ days
+
+Q: Can I get my stitches wet? / My stitches are pulling / What if a stitch comes out?
+GUIDELINE:
+🧵 Sutures & Stitches Care:
+✅ Keep dry first 24-48 hours.
+✅ May see small pieces of "dissolvable" sutures fall off.
+⚠️ Attention Needed: Suture pulling through skin, gap forming between edges, coming loose early, redness at sites.
+
+Q: My wound is opening up
+GUIDELINE:
+⚠️ Wound Opening (Dehiscence):
+Immediate Steps: Stay calm, apply gentle pressure with clean cloth, cover with moist gauze, contact surgeon immediately.
+🚨 Go to ER If: Organs/deep tissue visible, heavy bleeding, large gap.
+
+CATEGORY: PAIN MANAGEMENT
+==========================
+
+Q: How to manage wound pain? / Can I take ibuprofen?
+GUIDELINE:
+💊 Pain Management:
+Normal: Moderate pain days 1-2, decreasing daily, minimal by week 2.
+✅ Relief: Prescribed meds, Ice therapy (15-20 min on/30 off), Elevation.
+⚠️ Meds: Ask before taking NSAIDs (Ibuprofen/Aspirin) as they may affect healing/bleeding.
+
+Q: Pain is getting worse / Why does it hurt more at night?
+GUIDELINE:
+😣 Concerning Pain: Pain increasing after day 3, throbbing, or not sleeping through it. Night pain is common as distractions fade, but should improve daily.
+
+Q: Medications & Blood Thinners
+GUIDELINE:
+💊 Take as directed. Complete antibiotics. Watch for allergic reactions or severe dizziness. Do not take Aspirin without asking (bleeding risk).
+
+CATEGORY: ACTIVITY & LIFESTYLE
+==============================
+
+Q: When can I exercise? / return to work? / lift heavy objects?
+GUIDELINE:
+🏃 Activity Timeline:
+• Days 1-3: Rest, light walking only, no lifting >5-10 lbs.
+• Week 1: Light daily activities, no straining.
+• Weeks 2-3: Gradually increase; return to desk work.
+• Weeks 4-6: Most activities resume; light exercise.
+• Weeks 8+: Full activity usually OK (with approval).
+
+Q: When can I drive?
+GUIDELINE:
+🚗 Driving After Surgery:
+❌ NO driving if: On prescription pain meds, muscle relaxants, or cannot perform emergency stop/wear seatbelt comfortably.
+⏰ Timeline: Minor (24-48h), Abdominal (2-4w), Orthopedic (4-6w+).
+
+Q: How should I sleep?
+GUIDELINE:
+😴 Sleep Positions:
+• Abdominal: Back with pillows under knees; Recliner.
+• Limb: Elevate above heart level.
+• General: Take pain meds before bed; use extra pillows for support.
+
+CATEGORY: HEALING & TIMELINE
+============================
+
+Q: How long until fully healed? / What are the healing stages?
+GUIDELINE:
+⏰ Healing Timeline:
+1. Hemostasis (0-24h): Clotting.
+2. Inflammatory (Day 1-5): Redness/swelling.
+3. Proliferative (Day 5-21): Closure/Itching.
+4. Maturation (3w - 2yr): Scar fading.
+Visible skin closure is much faster than internal deep tissue healing.
+
+CATEGORY: NUTRITION & FACTORS
+==============================
+
+Q: What foods help healing? / Should I take vitamins?
+GUIDELINE:
+🍎 Nutrition for Healing:
+• 🥩 Protein: Lean meats, eggs, beans (Builds tissue).
+• 🍊 Vit C: Collagen formation (Citrus, peppers).
+• 💊 Zinc: Repair (Nuts, seeds, dairy).
+• 💧 Hydration: 8-10 glasses water daily.
+❌ Limit: Sugar, alcohol, processed foods.
+
+Q: Does smoking affect healing?
+GUIDELINE:
+🚭 Smoking & Healing:
+3x higher infection risk; 2x longer healing time. Nicotine constricts vessels and reduces oxygen to the wound. Stop 4-6 weeks before/after for best results.
+
+Q: Does diabetes affect healing?
+GUIDELINE:
+🩸 Diabetes Care:
+High sugar slows healing and increases infection risk. Check glucose frequently; target levels as advised. Higher vigilance for minor changes needed.
+
+CATEGORY: SCAR CARE
+===================
+
+Q: How to minimize scarring? / When to start treatment? / Is keloid forming?
+GUIDELINE:
+✨ Scar Management:
+Timeline: Year 1-2 for final appearance.
+✅ Minimizing: Silicone gel/sheets (after closure), CRITICAL Sun Protection (SPF 30+ for 1 year), Circular massage (starts week 2-3).
+Types: Hypertrophic (raised/red) vs Keloid (grows beyond original wound).
+
+CATEGORY: EMERGENCY & MEDICAL
+==============================
+
+Q: When should I call my doctor? / Emergency signs? / Go to ER?
+GUIDELINE:
+🚨 EMERGENCY - Call 911 or ER if:
+• Severe bleeding (spurting/pulsating).
+• Organs or deep tissue visible.
+• Difficulty breathing or chest pain.
+• Red streaks spreading from wound.
+• High fever (>101°F) with confusion.
+• Limb turning blue or severe numbness.
+• Wound completely opened up.
+
+Q: Do I need a second opinion?
+GUIDELINE:
+🤔 It's okay to advocate for yourself. Consider if wound isn't improving after 4 weeks or if you have recurring infections. Trust your instincts.
+
+Wound Care Support System
+EDUCATIONAL GUIDANCE ONLY - NOT A MEDICAL DIAGNOSIS
